@@ -2091,7 +2091,7 @@ wheels = [
 
 [[package]]
 name = "laboneq"
-version = "26.10.0"
+version = "26.10.1"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "attrs" },
@@ -2136,10 +2136,10 @@ dependencies = [
     { name = "zhinst-utils" },
 ]
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/de/e1/dea359127ea34b258c4cb750060a3d04a677b13b3b76fbe8dfb976ebae4f/laboneq-26.10.0-cp310-abi3-macosx_10_12_x86_64.macosx_11_0_arm64.macosx_10_12_universal2.whl", hash = "sha256:db6fbd6496a76c1aaf6ae7aaaba87d3d3a413b9534c1a0c6f16edd85d6dad2bd", size = 9696769, upload-time = "2026-10-29T21:00:47.536Z" },
-    { url = "https://files.pythonhosted.org/packages/ae/e8/087a91c0cdff31c68c78df6fcc2a2d9cf5f55843a9c426b14a74be009ec3/laboneq-26.10.0-cp310-abi3-manylinux_2_17_aarch64.manylinux2014_aarch64.whl", hash = "sha256:ca56434b9a92e0e2bad0ab7bcee9c23a19e10a7ac3e1bb288d142ee39c4602f9", size = 4993216, upload-time = "2026-10-29T21:00:53.41Z" },
-    { url = "https://files.pythonhosted.org/packages/f6/96/024e86152f4c1bf7b0d5063a1f146e572bea9efb15c9d3d3f32246aa0f96/laboneq-26.10.0-cp310-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl", hash = "sha256:bceda02125c5e22c55d7a443533eee5a9efe515449f55a78c7a79a851c46ed4d", size = 5271879, upload-time = "2026-10-29T21:00:50.968Z" },
-    { url = "https://files.pythonhosted.org/packages/3a/df/5679f4460e532ed741c1e1bec3843532aa0ea103dc4b405319d576c4d6e4/laboneq-26.10.0-cp310-abi3-win_amd64.whl", hash = "sha256:7bec1532e5b7ea718297e4b19774aa8e28871fce7c10524196d6aac5c6ca1b6b", size = 5108467, upload-time = "2026-10-29T21:00:55.715Z" },
+    { url = "https://files.pythonhosted.org/packages/85/57/8abce68bd934612c22071acfd7545fc2ac2731514d38b614d01ff2b4f6fa/laboneq-26.10.1-cp310-abi3-macosx_10_12_universal2.macosx_10_12_x86_64.macosx_11_0_arm64.whl", hash = "sha256:1609a513f2b12fb393d0f9bc4240a565b26ddfefd75518fa95ee677a78e9701b", size = 9696364, upload-time = "2026-11-06T18:06:00.772Z" },
+    { url = "https://files.pythonhosted.org/packages/d3/f5/8d90d04b3a8031f13eef2049999bf5a7993409f84d1572d92b48125037e1/laboneq-26.10.1-cp310-abi3-manylinux2014_aarch64.manylinux_2_17_aarch64.whl", hash = "sha256:18956e776944e1d907268930d1ae8baaf210d277f655eb3e3e878cb760b10f41", size = 4993762, upload-time = "2026-11-06T18:06:06.206Z" },
+    { url = "https://files.pythonhosted.org/packages/60/56/c5b7cf23a4e980546644e6e54db3cfc2dc940702d0fa7e357198ca7273d0/laboneq-26.10.1-cp310-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl", hash = "sha256:bee005e128ff5921c0fec891a8f445cb1511ec5dc19ddecc2c7893886b01d05a", size = 5270623, upload-time = "2026-11-06T18:06:03.977Z" },
+    { url = "https://files.pythonhosted.org/packages/aa/99/2c9426bfd1485e1e9f7c1d772cad0af8dc04bf92ac08412c7066a85a6498/laboneq-26.10.1-cp310-abi3-win_amd64.whl", hash = "sha256:d12016fa5c15f0150273c195a9045cbb18830c7e409df69f092a723443cf4ff6", size = 5106613, upload-time = "2026-11-06T18:06:08.559Z" },
 ]
 
 [[package]]
@@ -4433,7 +4433,7 @@ tests = [
 
 [package.metadata]
 requires-dist = [
-    { name = "laboneq", specifier = "==26.10" },
+    { name = "laboneq", specifier = "==26.10.1" },
     { name = "lark", specifier = ">=1.1.9,<2.0.0" },
     { name = "pyvisa-py", specifier = ">=0.8.0,<0.9.0" },
     { name = "qcodes", specifier = ">=0.52.0,<0.53.0" },
